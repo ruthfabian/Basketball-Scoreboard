@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    background: peachpuff;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    margin-top: 30px;
+}
+
+h3{
+    font-size: 40px;
+}
+
+.score{
+    background: black;
+    margin: 20px 0;
+    border-radius: 10px;
+    line-height: 150px;
+    font-size: 60px;
+    width: 150px;
+}
+
+h1{
+    font-family: 'Bitcoin Prop Single', system-ui;
+}
+
+.btn-div{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.btn{
+    padding: 10px;
+    border: 2px solid white;
+    background: peachpuff;
+    color: white;
+    font-weight: bolder;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background: white;
+    color: peru;
+    border: 3px solid peru;
+}
+
+#new-game-div{
+    margin: 40px 0;
+}
+
+#new-game{
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-weight: bolder;
+}
+
+#new-game:hover{
+    background: white;
+    color: peru;
+    cursor: pointer;
+    border: 3px solid peru;
+}
